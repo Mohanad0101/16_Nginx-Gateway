@@ -470,8 +470,11 @@ sudo systemctl reload nginx
 
 ### 1.6. Тестирование
 
-В аудитории Windows обычно нет прав на редактирование `C:\Windows\System32\drivers\etc\hosts`. Поэтому используем `curl` с параметром `--resolve`, который локально разрешает имя в IP без изменения системных файлов:
+use other limux mint vm 
 
+bash
+
+sudo nano /etc/hosts
 
 ```
 192.168.56.101  site1.local
@@ -479,10 +482,9 @@ sudo systemctl reload nginx
 ```
 
 Тогда сайты откроются в браузере:
-- `http://site1.local` → автоматический редирект на `https://site1.local`
-- `https://site1.local` (браузер предупредит о сертификате  нажмите «Перейти»)
+- `http://site1.local` 
+- `https://site1.local` 
 - `http://site2.local`
-
 
 ---
 
